@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "description": "Privacy-first real-time screen and context assistant for debugging, UI explanation, and code review.",
   "author": {
-    "name": "[TODO: Your Name or Team]",
-    "email": "[TODO: you@example.com]",
-    "url": "[TODO: https://your-site.example]"
+    "name": "sac",
+    "email": "joeroot000011@gmail.com",
+    "url": ""
   },
   "homepage": "[TODO: https://docs.example.com/livelens-ai]",
-  "repository": "[TODO: https://github.com/your-org/livelens-ai]",
+  "repository": "https://github.com/joe-root-001/live-lens",
   "license": "[TODO: MIT]",
   "keywords": [
     "screen-capture",
@@ -32,9 +32,9 @@
       "Read",
       "Write"
     ],
-    "websiteURL": "[TODO: https://your-site.example/livelens-ai]",
-    "privacyPolicyURL": "[TODO: https://your-site.example/privacy]",
-    "termsOfServiceURL": "[TODO: https://your-site.example/terms]",
+    "websiteURL": "",
+    "privacyPolicyURL": "",
+    "termsOfServiceURL": "",
     "defaultPrompt": [
       "Why is this code failing?",
       "Explain this UI",
