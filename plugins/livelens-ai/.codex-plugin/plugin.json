@@ -1,0 +1,48 @@
+{
+  "name": "livelens-ai",
+  "version": "0.1.0",
+  "description": "Privacy-first real-time screen and context assistant for debugging, UI explanation, and code review.",
+  "author": {
+    "name": "[TODO: Your Name or Team]",
+    "email": "[TODO: you@example.com]",
+    "url": "[TODO: https://your-site.example]"
+  },
+  "homepage": "[TODO: https://docs.example.com/livelens-ai]",
+  "repository": "[TODO: https://github.com/your-org/livelens-ai]",
+  "license": "[TODO: MIT]",
+  "keywords": [
+    "screen-capture",
+    "multimodal",
+    "debugging",
+    "ui-review",
+    "privacy-first"
+  ],
+  "skills": "./skills/",
+  "hooks": "./hooks.json",
+  "mcpServers": "./.mcp.json",
+  "apps": "./.app.json",
+  "interface": {
+    "displayName": "LiveLens AI",
+    "shortDescription": "Privacy-first screen assistant for debugging and UI understanding",
+    "longDescription": "LiveLens AI captures selected screen context, redacts sensitive data, and turns visible code, terminals, and interfaces into actionable debugging, review, and explanation help.",
+    "developerName": "[TODO: Your Team]",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "[TODO: https://your-site.example/livelens-ai]",
+    "privacyPolicyURL": "[TODO: https://your-site.example/privacy]",
+    "termsOfServiceURL": "[TODO: https://your-site.example/terms]",
+    "defaultPrompt": [
+      "Why is this code failing?",
+      "Explain this UI",
+      "Fix this error"
+    ],
+    "brandColor": "#0F766E",
+    "composerIcon": "./assets/livelens-small.svg",
+    "logo": "./assets/livelens-logo.svg",
+    "screenshots": []
+  }
+}
